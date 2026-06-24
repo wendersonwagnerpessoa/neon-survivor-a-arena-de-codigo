@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://cdrkulyaxtphj"]
+
+[ext_resource type="Script" uid="uid://dkcfrfv8fhbjo" path="res://scripts/item_coletavel.gd" id="1_unfi8"]
+[ext_resource type="Texture2D" uid="uid://up13ckanehx1" path="res://assets/1 - Dr. Science/Computer (32 x 16).png" id="1_ux1k3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_unfi8"]
+atlas = ExtResource("1_ux1k3")
+region = Rect2(0, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uekrr"]
+atlas = ExtResource("1_ux1k3")
+region = Rect2(32, 0, 32, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cs407"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_unfi8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uekrr")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xqv3r"]
+radius = 15.0
+
+[node name="ItemColetavel" type="Area2D" unique_id=552007497]
+position = Vector2(27, 34)
+script = ExtResource("1_unfi8")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=159723944]
+position = Vector2(1.7500019, 1.0000019)
+scale = Vector2(1.515625, 1.7500001)
+sprite_frames = SubResource("SpriteFrames_cs407")
+frame_progress = 0.7149891
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=378960458]
+position = Vector2(3, 5)
+shape = SubResource("CircleShape2D_xqv3r")

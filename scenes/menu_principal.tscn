@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cxyjcl8u83k0e"]
+
+[ext_resource type="Script" uid="uid://cydr6xoncwfr6" path="res://scripts/menu_principal.gd" id="1_mk4g1"]
+[ext_resource type="Texture2D" uid="uid://c0sjajedoy147" path="res://assets/menu.png" id="2_iep14"]
+
+[node name="MenuPrincipal" type="Control" unique_id=371943440]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1151.0
+offset_bottom = 648.0
+script = ExtResource("1_mk4g1")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=656298346]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 647.0
+texture = ExtResource("2_iep14")
+
+[node name="BotaoNovoJogo" type="Button" parent="." unique_id=711790060]
+layout_mode = 0
+offset_left = 423.0
+offset_top = 423.0
+offset_right = 722.0
+offset_bottom = 483.0
+flat = true
+
+[node name="BotaoSair" type="Button" parent="." unique_id=303521990]
+layout_mode = 0
+offset_left = 423.0
+offset_top = 506.0
+offset_right = 723.0
+offset_bottom = 566.0
+flat = true
